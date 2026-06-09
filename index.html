@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Tracker Pro | Premium Analytics</title>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header>
+        <div class="header-logo">
+            <h1>Grade <span class="gradient-text">Tracker</span></h1>
+        </div>
+        <div class="header-actions">
+            <label class="theme-switch" for="theme-toggle">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider">
+                    <div class="icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                            class="sun-svg">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M22 12h2" />
+                            <path d="m4.93 19.07 1.41-1.41" />
+                            <path d="m17.66 6.34 1.41-1.41" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                            class="moon-svg">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                    </div>
+                </span>
+            </label>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Track Your <span class="gradient-text">Academic</span> Success</h2>
+
+            <div class="logo-container">
+                <svg width="140" height="140" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:var(--primary-light);stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:var(--accent);stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="logo-glow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="4" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                        </filter>
+                    </defs>
+                    <!-- Shield Shape -->
+                    <path d="M50 10 L85 25 C85 55 70 80 50 90 C30 80 15 55 15 25 L50 10Z" fill="rgba(59, 130, 246, 0.1)"
+                        stroke="url(#logo-gradient)" stroke-width="3" filter="url(#logo-glow)" />
+
+                    <!-- Graduation Cap Icon -->
+                    <path d="M30 45 L50 35 L70 45 L50 55 L30 45Z" fill="white" />
+                    <path d="M70 45 L70 55" stroke="white" stroke-width="2" stroke-linecap="round" />
+                    <path d="M40 50 V60 C40 60 45 65 50 65 C55 65 60 60 60 60 V50" stroke="white" stroke-width="2"
+                        fill="none" />
+
+                    <!-- Sparkles/Data Dots -->
+                    <circle cx="50" cy="20" r="2" fill="var(--primary-light)" />
+                    <circle cx="75" cy="70" r="1.5" fill="var(--accent)" />
+                    <circle cx="25" cy="70" r="1.5" fill="var(--primary-light)" />
+                </svg>
+            </div>
+        </section>
+
+        <section class="features-grid">
+            <a href="report-card.html" class="feature-card glass">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                        <polyline points="14 2 14 8 20 8" />
+                        <line x1="16" y1="13" x2="8" y2="13" />
+                        <line x1="16" y1="17" x2="8" y2="17" />
+                        <polyline points="10 9 9 9 8 9" />
+                    </svg>
+                </div>
+                <h3>Report Card</h3>
+            </a>
+
+            <a href="converter.html" class="feature-card glass">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 3h5v5" />
+                        <path d="M8 3H3v5" />
+                        <path d="M21 16v5h-5" />
+                        <path d="M3 16v5h5" />
+                        <path d="m3 3 18 18" />
+                        <path d="m21 3-18 18" />
+                    </svg>
+                </div>
+                <h3>Grade Converter</h3>
+            </a>
+        </section>
+    </main>
+
+    <footer class="glass">
+        <p>&copy; 2026 Grade Tracker Pro | Precision Academic Analytics</p>
+    </footer>
+
+    <script src="shared.js"></script>
+</body>
+
+</html>
